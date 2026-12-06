@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "bhem-skills",
-  "description": "Boon Eng's skills plus Addy Osmani's engineering skills, installable in one step.",
+  "description": "Personal skills plus Addy Osmani's engineering skills, installable in one step.",
   "owner": { "name": "bhemfine" },
   "plugins": [
     {
